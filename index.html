@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Cards</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <!-- Card 1: Dark Speech Bubble -->
+        <section class="card-display">
+            <div class="testimonial-1">
+                <div class="speech-bubble">
+                    <p>I have been solving all the project ideas on roadmap.sh and I am surprised how far I have come from where I started.</p>
+                    <p class="highlight">Highly recommended!</p>
+                </div>
+                <div class="profile">
+                    <img src="assets/avatar-artem.png" alt="Artem Jones" class="avatar-large">
+                    <div class="info">
+                        <h3>Artem Jones</h3>
+                        <p>Junior Frontend Developer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Card 2: White Simple Card -->
+        <section class="card-display">
+            <div class="testimonial-2">
+                <p>Since starting my career in 2021, I have only followed one resource, roadmap.sh, it truly helped me go from 0 to having a job and changing the financial trajectory of my family</p>
+                <div class="profile-inline">
+                    <img src="assets/avatar-junior.png" alt="Artem Jones" class="avatar-large">
+                    <div class="info">
+                        <h3>Artem Jones</h3>
+                        <p>Junior Frontend Developer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Card 3: Side-by-Side Image and Dark Card -->
+        <section class="card-display span-2-col">
+            <div class="testimonial-3">
+                <div class="image-side">
+                    <img src="assets/avatar-jackie.png" alt="Jackie Mackle">
+                </div>
+                <div class="content-side">
+                    <div class="stars">★★★★★</div>
+                    <h2>Jackie Mackle</h2>
+                    <p class="role">Engineering Manager</p>
+                    <p>I find myself recommending roadmap.sh to all the internees or junior developers. It's a great way to skill up and grow in your career.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Card 4: Carousel Style -->
+        <section class="card-display span-2-col">
+            <div class="testimonial-4">
+                <p>roadmap.sh is an incredible resource. I was fortunate to discover it during my university days in 2018. Back then, it was just a single repository with three images. It's amazing to see how much impact it has had on millions of lives since then.</p>
+                <div class="carousel-controls">
+                    <button class="arrow-btn" aria-label="Previous">&lt;</button>
+                    <div class="avatars">
+                        <img src="assets/avatar-junior.png" alt="User 1" class="avatar-small inactive">
+                        <img src="assets/avatar-artem.png" alt="Artem Jones" class="avatar-small active">
+                        <img src="assets/avatar-junior.png" alt="User 3" class="avatar-small inactive">
+                    </div>
+                    <button class="arrow-btn" aria-label="Next">&gt;</button>
+                </div>
+                <h3>Artem Jones</h3>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
